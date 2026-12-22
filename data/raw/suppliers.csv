@@ -1,0 +1,6 @@
+supplier_id,supplier_name,products_supplied,town,payment_terms
+S01,Highlands Feeds Ltd,Animal feeds,Thika,30 days credit
+S02,Rift Vet Distributors,"Veterinary drugs, vaccines, acaricides",Nairobi (Industrial Area),14 days credit
+S03,GreenField Agrochem Ltd,"Agrochemicals, fertilizers",Nairobi (Ruaraka),Cash on delivery
+S04,Savanna Seeds Co.,Seeds,Nakuru,Cash on delivery
+S05,Thika Agro Supplies,Equipment and general farm tools,Thika,7 days credit

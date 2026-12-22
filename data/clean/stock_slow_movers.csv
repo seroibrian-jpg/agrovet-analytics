@@ -1,0 +1,14 @@
+product_id,product_name,category,on_hand,value,daily_sales,days_of_cover
+P007,Pig Finisher Meal 70kg,Animal Feeds,25,69200,0.06578947368421052,380.0
+P018,Teat Dip 5L,Veterinary Drugs,13,20132,0.06578947368421052,197.60000000000002
+P038,Lambda-cyhalothrin 250ml,Agrochemicals,33,17508,0.02631578947368421,1254.0
+P044,Hybrid Maize Seed (Mid-altitude) 2kg,Seeds,36,16416,0.2894736842105263,124.36363636363636
+P051,Brachiaria Fodder Seed 1kg,Seeds,9,11493,0.013157894736842105,684.0
+P062,Gumboots,Equipment & Tools,11,8503,0.06578947368421052,167.20000000000002
+P061,Milking Can 20L,Equipment & Tools,4,7848,0.013157894736842105,304.0
+P063,Jembe (Hoe),Equipment & Tools,17,7344,0.11842105263157894,143.55555555555557
+P064,Pruning Shears,Equipment & Tools,10,6210,0.05263157894736842,190.0
+P066,Poultry Drinker 5L,Equipment & Tools,19,4351,0.07894736842105263,240.66666666666669
+P030,Fowl Pox Vaccine 500 doses,Veterinary Drugs,6,4332,0.0,
+P050,Spinach Seed 100g,Seeds,15,2970,0.013157894736842105,1140.0
+P067,Infrared Brooder Bulb 250W,Equipment & Tools,4,2846,0.0,
