@@ -1,0 +1,458 @@
+row_id,date,customer,item,qty,amount,payment
+1,01.10.2026,wekesa macharia,Maize seed highland,1,600,M-pesa
+2,Oct 01,Wekesa Macharia,DAP,1,"KES 5,130",M pesa
+3,01.10.2026,walkin,NPK 23:23:0 50kg,3,Ksh15570,
+4,01.10.2026,,Wound Spray 200ml,1,Ksh410,cash
+5,01.10.2026,walk in,Hybrid Maize Seed (Mid-altitude) 2kg,1,580/=,Mpesa
+6,01.10.2026,,NPK 23:23:0 50kg,5,25950,mpesa
+7,01.10.2026,-,Piperazine Poultry Dewormer 100g,2 pcs,310,M pesa
+8,01.10.2026,,Mineral Lick Block 5kg,3,"KES 2,460",Cash
+9,01.10.2026,-,DAIRY MEAL 70KG,1,2940,cash 
+10,01.10.2026,cash cust,IVERMECTIN 1% INJECTABLE 50ML,1,Ksh1030,cash 
+11,01.10.2026,walkin,Copper Oxychloride 1kg,2,1540,cash 
+12,01.10.2026,,DAP Fertiliizer 50kg,1,"5,130/=",Cash
+13,01.10.2026,,can fertilizer 10kg,1,Ksh1040,CASH
+14,01.10.2026,,NPK23:23:050kg,4,Ksh20760,MPESA
+15,01.10.2026,-,Multivitamin Injectable 100ml,2,"KES 1,240",mpesa
+16,01.10.2026,walk in,Beans Seed (Rosecoco) 1kg,1,370/=,mpesa
+17,02.10.2026,,poultry drinker 5l,1,360,M pesa
+18,02.10.2026,,PENICILLIN-STREPTOMYCIN 100ML,2,1440,M-pesa
+19,02.10.2026,,Hbyrid Maize Seed (Mid-altitude) 2kg,2,1160,M pesa
+20,02.10.2026,,Growers Mash 70kg,1,3400,mpesa
+21,02.10.2026,cash cust,SYRINGE 10ML,5,Ksh150,M pesa
+22,02.10.2026,-,BEANS SEED (ROSECOCO) 1KG,3,"KES 1,110",M pesa
+23,02.10.2026,-,DPA Fertilizer 10kg,5,6000,M-pesa
+24,02.10.2026,,Syringe 100ml,2,Ksh60,cash 
+25,Oct 02,-,roundup type 1L,10,6700,Cash
+26,02.10.2026,walkin,Kale (Sukuma Wiki) Seed 100g,3,675,cash 
+27,02.10.2026,,Gumobots,1,1130,MPESA
+28,02.10.2026,,layers mash,2,"7,000/=",Mpesa
+29,02.10.2026,Maina Ng'ang'a,cypermethrin insecticide 250ml,2,Ksh1240,Mpesa
+30,03.10.2026,Chege Waithera,Urea 50kg,1,"KES 4,800",cash 
+31,03.10.2026,Waithera Chege,mancozeb 1 kg,2,"1,340/=",cash
+32,03.10.2026,Waitherra Chege,can fertilizer 10kg,1 bags,Ksh1040,
+33,03.10.2026,,Hybrrid Maize Seed (Highland) 2kg,1,600/=,M-pesa
+34,03.10.2026,Nduta Kimani,Intramammary tubes,4,740,deni
+35,03.10.2026,mwangi njoroge,GrowersMash70kg,2 bags,"KES 6,800",MPESA
+36,03.10.2026,maina wainaina,Dairy meal,1,"KES 2,940",mpesa
+37,03.10.2026,maina wainaina,CAN Fertilizer 10kg,2,"2,080",M pesa
+38,03.10.2026,maina wainaina,Hybrid Maize Sed (Highland) 2kg,1,Ksh600,Mpesa
+39,Oct 03,Maina Wainaina,chick mash,1,"3,710",Mpesa
+40,03.10.2026,Wachira Waweru,Multivitamin Injectable 100ml,2,Ksh1240,Deni
+41,03.10.2026,Waweru Wachira,CAN Fertilizer 10kg,3,"3,120",Credit
+42,03.10.2026,cash cust,DAIRY MEAL 70KG,5 pcs,"14,700",cash
+43,03.10.2026,cash cust,Sulphur Dust 1kg,2,826/=,cash 
+44,,,TOTAL,,"33,384",
+45,03.10.2026,-,CAN Fertilizzer 10kg,5 pc,"5,200/=",cash
+46,03.10.2026,,Poultry Electrolyts Sachet,1,105,CASH
+47,03.10.2026,cash cust,Copper Oxychloride 1kg,5,Ksh3850,Cash
+48,03.10.2026,cash cust,Poultry Electrolytes Sachet,1,,Cash
+49,,,TOTAL,,"65,787",
+50,03.10.2026,cash cust,Ivermectin 1% Injectable 50ml,1,"1,030/=",CASH
+51,03.10.2026,A. Gitau,npk 23:23:0 50kg,3,"15,570/=",Cash
+52,03.10.2026,A. Gitau,Organic Compots 25kg,1 bags,KES 820,cash 
+53,03.10.2026,K. Muraya,DAIRY MEAL 70KG,1,,M pesa
+54,05.10.2026,,Dairy meal,,Ksh2940,M pesa
+55,Oct 05,-,Beaans Seed (Rosecoco) 1kg,1,370,M pesa
+56,05.10.2026,,NPK 17:1:717 50kg,10,Ksh52400,Mpesa
+57,05.10.2026,walk in,Penicillin-Streptomycin100ml,30,"KES 2,160",MPESA
+58,05.10.2026,walk in,DAP FERTILIZER 10KG,1,Ksh1200,Mpesa
+59,05.10.2026,walkin,DairyMeal70kg,2,Ksh5880,cash
+60,05.10.2026,,maize seed (hi),1,600,cash
+61,05.10.2026,Thuo Nyambura,DairyMeal70kg,2,"5,880",M-pesa
+62,05.10.2026,Nyambura Thuo,Pig Finisher Meal 70kg,1,"KES 3,040",M pesa
+63,05.10.2026,,syringe,2,60/=,Mpesa
+64,05.10.2026,,syringe,1,30,cash 
+65,05.10.2026,,kale (sukuma wiki) seed 100g,5,"KES 1,125",Cash
+66,05.10.2026,,Cabbage Hybrid Seed 10g,1,KES 540,M-pesa
+67,05.10.2026,Otieno Chege,layers mash,2 pcs,"7,000",Deni
+68,,,TOTAL,,"70,826",
+69,05.10.2026,-,D.A.P 50kg,2,"KES 10,260",M-pesa
+70,05.10.2026,walk in,NPK17:17:1750kg,1,5240,M pesa
+71,05.10.2026,,syringe,2 bags,Ksh60,M pesa
+72,Oct 05,,Kale (Sukuma Wiki) Seed 100g,10,"KES 2,250",M-pesa
+73,,,TOTAL,,"31,322",
+74,05.10.2026,,Maize seed highland,3,"1,800/=",CASH
+75,05.10.2026,njuguna kamau,Layers Mash 7k0g,1 pcs,"KES 3,500",mpesa
+76,05.10.2026,Njuguna Kamau,Poultry Electrolytes Sachet,1,KES 105,M-pesa
+77,05.10.2026,Njjuguna Kamau,Organic Compost 25kg,1,KES 820,Mpesa
+78,05.10.2026,Njuguna Kamau,Chicks mash 70,5,"KES 17,622",Mpesa
+79,05.10.2026,Kiptoo Karanja,CHICK MASH,2 pcs,"7,049",Mpesa
+80,05.10.2026,K. Karanja,LAYERS,1,"3,500",mpesa
+81,05.10.2026,Karanja Kiptoo,Dexamethasone Injection 30ml,2,990,mpesa
+82,06.10.2026,walk in,Hybrrid Maize Seed (Mid-altitude) 2kg,10,"KES 5,800",M-pesa
+83,06.10.2026,walkin,SpinachSeed100g,1 pcs,310,mpesa
+84,06.10.2026,,Maize Germ 70kg,2,"4,220",MPESA
+85,06.10.2026,walk in,maize seed (hi),2,"KES 1,200",mpesa
+86,06.10.2026,walk in,syring 10ml,2,60,cash 
+87,06.10.2026,-,Piperazine Poultry Dewormer 1100g,1,Ksh147,MPESA
+88,06.10.2026,walk in,Wound Spray 200ml,5,"KES 2,050",M pesa
+89,06.10.2026,cash cust,CAN Fertilizerr 10kg,1,"1,040/=",M-pesa
+90,06.10.2026,-,Chicks mash 70,2,"7,420/=",M-pesa
+91,06.10.2026,Wachira Gicchuru,Calf Pellets 70kg,1,"3,500/=",Credit
+92,06.10.2026,Gichuru Wachira,Pig Finisher Meal 70kg,1 pc,3040,Deni
+93,06.10.2026,Wachira Gicchuru,CAN FERTILIZER 10KG,5,5200,Deni
+94,06.10.2026,Gacheru Thuo,Kale( Sukuma Wiki) Seed 100g,2,KES 450,credit
+95,06.10.2026,walkin,Penicillin-Streptomycin 100ml,1 pcs,KES 720,MPESA
+96,06.10.2026,,Metalaxyl + Mancozeb 1kg,5,"9,000",M-pesa
+97,06.10.2026,Maina Kibet,NPK23:23:050kg,1,"5,190/=",cash
+98,06.10.2026,Kibet Maina,dairy mael,1,2940,cash 
+99,06.10.2026,maina kibet,CHICK MASH 70KG,3,"10,796/=",cash
+100,06.10.2026,Gittau Githinji,Mineral Lick Block 5kg,3,"2,460",deni
+101,07.10.2026,-,Dairy meal,5,"14,700",MPESA
+102,07.10.2026,,CAN FERTILIZER 50KG,1,"KES 4,480",Mpesa
+103,07.10.2026,walkin,dap 10 kg,1,1200,M-pesa
+104,Oct 07,kamau muraya,syringe,1,30/=,CREDIT
+105,Oct 07,-,Organic Compost 25kg,1,KES 820,M pesa
+106,07.10.2026,walkin,Maize seed highland,10,,mpesa
+107,07.10.2026,walkin,Beans Seed (Rosecoco) 1kg,2,KES 740,Mpesa
+108,07.10.2026,,CAN Fertilizer 10kg,1,"KES 1,040",M-pesa
+109,07.10.2026,maina ng'ang'a,Hybrid MMaize Seed (Highland) 2kg,3,"1,800",Cash
+110,07.10.2026,Maina Ng'ang'a,CAN FERTILIZER 50KG,2,,cash
+111,07.10.2026,cash cust,Broiler Starter 50kg,2 bags,Ksh6480,M-pesa
+112,07.10.2026,cash cust,CAN Fertilizer 10kg,1,,MPESA
+113,08.10.2026,cash cust,Beans Seed (Rosecoco)1kg,3,"1,110/=",cash
+114,08.10.2026,,Mancozeb,,670/=,Cash
+115,08.10.2026,walkin,OTC 20% LA,10,"KES 6,700",CASH
+116,08.10.2026,,diary meal,1 bags,"2,940/=",Mpesa
+117,08.10.2026,walkin,Beans Seed (Rosecoco) 1kg,2,740,Mpesa
+118,08.10.2026,gitau githinji,Amitraz 12.5% Acariicide 1L,2,"3,400/=",Mpesa
+119,08.10.2026,Gitau Githinji,MINERAL LICK BLOCK 5KG,2,"KES 1,640",MPESA
+120,08.10.2026,gitau githinji,Oxy-tet 20%,3,,MPESA
+121,08.10.2026,gitau githinji,Layers Mash 0kg,2,"KES 7,000",M-pesa
+122,08.10.2026,Gacheru Munene,Syringes 10 ml,10 units,Ksh300,mpesa
+123,08.10.2026,Gacheru Munene,BeansSeed(Rosecoco)1kg,10 pcs,"3,700/=",M pesa
+124,08.10.2026,M. Nderitu,Multivitamin Injectable 100ml,1,620,cash 
+125,08.10.2026,Nderitu Mumbi,IM tube,1,KES 185,cash
+126,Oct 08,Wekessa Macharia,tomato hybrid seed 10g,1,Ksh1540,MPESA
+127,08.10.2026,Wekesa Macharia,Hybrid Maize Seed (Highland)2 kg,3,,MPESA
+128,08.10.2026,Mugo Ndungu,DAP small,1,Ksh1200,M-pesa
+129,08.10.2026,W. Gichuru,Syringes 10 ml,5,150,M pesa
+130,08.10.2026,-,syringe,1,30/=,M pesa
+131,Oct 09,cash cust,dap 10 kg,5,"KES 6,000",cash 
+132,09.10.2026,cash cust,Gumboro Vaaccine 1000 doses,2 pcs,"KES 2,060",CASH
+133,09.10.2026,,diary meal,3,Ksh8820,Mpesa
+134,09.10.2026,cash cust,IntramammaryTube(mastitis),4,KES 703,MPESA
+135,09.10.2026,cash cust,CAN Fretilizer 10kg,1,1040,mpesa
+136,09.10.2026,N. Kimani,Broiler Starter 50kg,-1,"3,240/=",M pesa
+137,09.10.2026,Ndtua Kimani,GrowersMash70kg,1 pc,Ksh3230,MPESA
+138,,,TOTAL,,"62,730",
+139,09.10.2026,Karimi Kimani,NPK 23:23:0 50kg,2,Ksh10380,CREDIT
+140,09.10.2026,Karimi Kimani,MANCOZEB,2 pcs,"KES 1,340",deni
+141,09.10.2026,walkin,GROWERS MASH 70KG,5,Ksh17000,cash
+142,09.10.2026,walk in,ALBENDAZOLE 2.5% DRENCH 1L,1,"KES 1,290",cash
+143,09.10.2026,-,NPK 17:17:17 50KG,4,20960,mpesa
+144,Oct 09,cash cust,CalfPellets70kg,1,Ksh3500,cash 
+145,09.10.2026,-,layers mash,1,"3,500",M-pesa
+146,09.10.2026,-,can fertilizer 10kg,1,1040,M pesa
+147,Oct 09,,mancozeb 1 kg,3,Ksh2010,M-pesa
+148,09.10.2026,Mwangi Njoroge,PIPERAZINE POULTRY DEWORMER 100G,-2,310/=,cash 
+149,09.10.2026,Mwangi Njoroge,BROILER STARTER 50KG,2 bags,"KES 6,480",Cash
+150,09.10.2026,cash cust,Wheaat Bran 70kg,1,"KES 1,910",M-pesa
+151,09.10.2026,,CAN FERTILIZER 10KG,1,1040,MPESA
+152,09.10.2026,,CAN FERTILIZER 10KG,1,1040,MPESA
+153,09.10.2026,,hybrid maize seed (mid-altitude) 2kg,1,Ksh580,cash 
+154,Oct 09,cash cust,Newcastle Vaccine 1000 doses,2,"KES 1,860",Mpesa
+155,09.10.2026,Nduta Kimani,Piperazine Poultry Dewormer 100g,1,155,CREDIT
+156,09.10.2026,,CAN,1,"KES 4,480",Cash
+157,09.10.2026,walkin,mastitis tube,,185,cash
+158,09.10.2026,cash cust,Gummboots,1,Ksh1130,cash 
+159,09.10.2026,Wainaina Kariuki,CAN Fertliizer 50kg,1,Ksh4480,M pesa
+160,09.10.2026,walkin,Piperazine Poultry Dewormer 100g,1,155,MPESA
+161,09.10.2026,walkin,D/meal,1,"2,940",Mpesa
+162,Oct 10,,Wheat Bran 70kg,2 pcs,3820,Cash
+163,10.10.2026,walk in,SYRINGE 10ML,10,KES 300,cash 
+164,,,,,,
+165,Oct 10,walk in,DAIRY MEAL 70KG,1,"2,940",CASH
+166,Oct 10,Gacheru Thuo,LAYERS,1,"3,500/=",MPESA
+167,10.10.2026,-,PENICILLIN-STREPTOMYCIN 100ML,2 units,1440,mpesa
+168,10.10.2026,walk in,NPK 23:23:0 50kg,1,"5,190",mpesa
+169,10.10.2026,,dairy mael,1,,CASH
+170,10.10.2026,cash cust,DAIRY MEAL 70KG,3,8820,Cash
+171,10.10.2026,A. Gitau,CypermethrinInsecticide250ml,2,"KES 1,240",Deni
+172,10.10.2026,,Penicillin-Streptomycin 100ml,1 pcs,720/=,M-pesa
+173,10.10.2026,,DAP FERTILIZER 50KG,3,Ksh15390,Cash
+174,10.10.2026,,CANFertilizer10kg,2,"2,080",cash
+175,10.10.2026,,Mancozeb,1,Ksh670,cash 
+176,10.10.2026,-,dairy mael,2,"5,880/=",M pesa
+177,10.10.2026,cash cust,CAN Fertilizer 10kg,1,"1,040",M pesa
+178,10.10.2026,,MultivitaminInjectable100ml,1 pc,620/=,Mpesa
+179,10.10.2026,walkin,mastitis tube,2,370,mpesa
+180,10.10.2026,,BROILER STARTER 50KG,1 pc,"3,240",mpesa
+181,10.10.2026,,MAIZE GERM 70KG,1,"2,110/=",M-pesa
+182,10.10.2026,walk in,WHEAT BRAN 70KG,2,"3,820",Cash
+183,10.10.2026,,CAN Fertilzer 10kg,1,"1,040",CASH
+184,10.10.2026,njuguna kamau,Cypermethrni Dip 1L,3,"4,470/=",CREDIT
+185,10.10.2026,Njuguna Kamau,Grower sMash 70kg,1,"3,400/=",credit
+186,10.10.2026,walk in,glyphosate 1ltr,2,Ksh1340,mpesa
+187,10.10.2026,,hybrid maize 2kg,2,"1,200/=",Mpesa
+188,,,,,,
+189,10.10.2026,cash cust,dairy mael,1,2940,
+190,10.10.2026,cash cust,Chic Mash 70kg,3,Ksh10574,M-pesa
+191,12/10/26,Wachira Maina,DAP Fertilzier 50kg,4,"KES 19,494",M pesa
+192,12/10/26,walkin,OTC 20% LA,2,"1,340/=",mpesa
+193,12/10/26,,Amprolium Coccidiostat 100g,10,"3,600/=",M pesa
+194,12/10/26,,NEEDLES 18G (PACK OF 10),1,155/=,Mpesa
+195,12/10/26,-,Cypermethrin Insecticide250ml,1,KES 620,MPESA
+196,12/10/26,walkin,tylosin water soluble 100g,1,770,CASH
+197,12/10/26,,Wheat Bran 70kg,5,"9,550/=",cash 
+198,Oct 12,,LEVAMISOLE DRENCH 1L,10,"11,300/=",cash 
+199,12/10/26,walkin,POULTRY ELECTROLYTES SACHET,2 bags,210/=,M-pesa
+200,12/10/26,Maina Macharia,dairy mael,2,Ksh5880,CREDIT
+201,12/10/26,Macharia Maina,Penicillin-Streptomycin 100ml,5,"KES 3,600",Deni
+202,12/10/26,walkin,Syringe10ml,10,300/=,M-pesa
+203,12/10/26,,DAP  Fertilizer 50kg,2,"10,260/=",MPESA
+204,Oct 12,cash cust,Maize Germ  70kg,3,"6,330",Mpesa
+205,12/10/26,walkin,hybrid maize 2kg,3 pc,"KES 1,800",Mpesa
+206,12/10/26,,Organic Compost 52kg,2,Ksh1640,mpesa
+207,12/10/26,Wachira Maina,DAPFertilizer10kg,1,"KES 1,200",M pesa
+208,12/10/26,Maina Kibet,Intramammary Tube (matitis),1,185/=,deni
+209,12/10/26,walk in,Hybrid aMize Seed (Mid-altitude) 2kg,2,Ksh1160,CASH
+210,12/10/26,,jembe (hoe),1 pcs,620,cash
+211,12/10/26,,GlyphosateHerbicide1L,1,KES 670,Mpesa
+212,,,,,,
+213,12/10/26,,npk 17:17:17 50kg,1,5240,M pesa
+214,Oct 12,,Sulphur Dsut 1kg,2,Ksh870,mpesa
+215,13/10/26,,can fertilizer 10kg,3,"KES 3,120",MPESA
+216,13/10/26,cash cust,syring 10ml,1,KES 30,M-pesa
+217,13/10/26,,DAIRY MEAL 70KG,2,"5,880/=",mpesa
+218,13/10/26,walkin,roundup type 1L,10,"6,700/=",Mpesa
+219,13/10/26,walk in,DAP FERTILIZER 10KG,2,"2,400/=",MPESA
+220,13/10/26,,LAYERS MASH 70KG,1,"3,500/=",cash
+221,13/10/26,walk in,DAPFertilizer10kg,3,Ksh3600,CASH
+222,13/10/26,,CalfPellets70kg,1 pcs,"3,500",cash
+223,Oct 13,,Poultry Electrolytes Scahet,1,105,Mpesa
+224,14/10/26,cash cust,Folar Feed 1L,2,"KES 1,860",Cash
+225,14/10/26,,Broiler Starter 50kg,1 bags,"3,240",M-pesa
+226,14/10/26,,CABBAGE HYBRID SEED 10G,10 pcs,Ksh5400,CASH
+227,14/10/26,Kariuki Gathogo,Kale (Sukuma Wiki) Seed 100g,2,Ksh450,cash
+228,14/10/26,,diminazene injection 23.6% 10g,10,5400,MPESA
+229,14/10/26,,Mancozeb FFungicide 1kg,1,,Mpesa
+230,14/10/26,-,CANFertilizer10kg,3,"3,120",Mpesa
+231,14/10/26,Kamau Njuguna,Growers Mash 7k0g,2,Ksh6800,M pesa
+232,14/10/26,Wanjiku Munene,Mancozeb,3,"2,010",MPESA
+233,15/10/26,-,chick mash,1,Ksh3710,Mpesa
+234,15/10/26,walk in,KNAPSACK SPRAYER 16L,1 pc,"KES 4,330",M pesa
+235,15/10/26,walk in,KNAPSACK SPRAYER 16L,1 pc,"KES 4,330",M pesa
+236,15/10/26,walk in,CAN Fertilizer 10kg,1,"1,040",Cash
+237,15/10/26,-,dexamethasone injection 30ml,5,"KES 2,475",Cash
+238,15/10/26,,Dairy Mal 70kg,1,"2,940",CASH
+239,15/10/26,M. Kamau,Beans Seed (Rosecoco) 1kg,10,Ksh3700,MPESA
+240,15/10/26,Mutua Kamau,syring 10ml,1,KES 30,MPESA
+241,15/10/26,walkin,Tylosin Water Soluble 10g,1,Ksh770,CASH
+242,15/10/26,walkin,BroilerStarter50kg,2,Ksh6480,cash 
+243,15/10/26,-,Diminazene Injection 23.6% 10g,1,540/=,Cash
+244,15/10/26,,Tlosin Water Soluble 100g,3,"2,310",Cash
+245,15/10/26,,DAIRY MEAL 70KG,1,"2,940",cash 
+246,15/10/26,,NPK 17:17:17 50kg,4,20960,cash
+247,15/10/26,Gichuru Wachira,Organic CCompost 25kg,3,"2,460",CASH
+248,15/10/26,Wachira Gichuru,Poultry Electrolytes Sachet,1 pcs,Ksh105,cash 
+249,15/10/26,maina wainaina,dairy mael,1,"2,940",deni
+250,15/10/26,G. Wainaina,Pour-On Acaricide 1L,5 pcs,"9,264/=",Mpesa
+251,Oct 15,Githinji aWinaina,Amitraz 12.5% Acaricide 1L,5,"8,075",M pesa
+252,15/10/26,Mwangi Kariuki,chick mash,1 pc,"3,710",mpesa
+253,16/10/26,Kariuki Wainaina,Syringes 10 ml,10,Ksh300,mpesa
+254,16/10/26,-,HYBRID MAIZE SEED (HIGHLAND) 2KG,1 units,600,cash 
+255,16/10/26,,glyphosate 1ltr,1 pcs,636/=,cash
+256,16/10/26,Nyokabi Ng'ang'a,DAP 10kg,1,1200,deni
+257,16/10/26,,Hybrid Maize Seed (Higland) 2kg,2,Ksh1200,cash 
+258,16/10/26,gacheru thuo,maize germ 70kg,2,4220,cash
+259,16/10/26,Waitehra Chege,Organic Compost 25kg,-1,820/=,Deni
+260,16/10/26,N. Kimani,HybridMaizeSeed(Highland)2kg,1,600,Cash
+261,,,TOTAL,,"47,285",
+262,16/10/26,-,MINERAL LICK BLOCK 5KG,1,820/=,M pesa
+263,16/10/26,-,D/meal,1,Ksh2940,CASH
+264,16/10/26,walk in,Syringes 10 ml,2,60/=,mpesa
+265,16/10/26,,Syringe 10lm,5 pc,150/=,M-pesa
+266,16/10/26,walkin,DAIRY MEAL 70KG,3 bags,Ksh8820,Mpesa
+267,16/10/26,-,Multivitamin Injectable 100ml,5,"3,100",M pesa
+268,17/10/26,,Cabbage Hybrid Seed 10g,2,"1,080/=",Mpesa
+269,17/10/26,-,Tomato Hybrid Seed 10g,1,Ksh1540,mpesa
+270,17/10/26,-,Tomato Hybrid Seed 10g,1,Ksh1540,mpesa
+271,17/10/26,kamau muraya,Pour-On Acaricide 1L,2,3820,Credit
+272,17/10/26,Kamau Muraya,Amitraz 12.5% Acariicide 1L,1,"1,700",Deni
+273,17/10/26,Kamau Muraya,NPK 17:17:17 50kg,3,Ksh15720,credit
+274,17/10/26,otieno chege,ChickMash70kg,2,Ksh7420,M-pesa
+275,17/10/26,cash cust,DairyMeal70kg,1,"2,940/=",cash
+276,17/10/26,Nyokabi Waweru,D.A.P 50kg,3 pcs,"KES 15,390",CREDIT
+277,17/10/26,Thuo Nyambura,Amitraz12.5%Acaricide1L,1,"1,700/=",mpesa
+278,17/10/26,Thuo Nyambura,Multivitamin Innjectable 100ml,3,Ksh1860,Mpesa
+279,17/10/26,Nyambura Thuo,WheatBran70kg,3,"5,730",Mpesa
+280,17/10/26,Kamau Muraya,Needles 18G (pack of 10),2,Ksh310,deni
+281,,,,,,
+282,17/10/26,Muraya Kamau,diary meal,1,2940,CREDIT
+283,17/10/26,walk in,syringe,2,60,Mpesa
+284,17/10/26,walk in,Maize seed highland,1,600,MPESA
+285,17/10/26,,PIPERAZINE POULTRY DEWORMER 100G,1,155,mpesa
+286,17/10/26,-,syring 10ml,1,KES 30,cash
+287,17/10/26,walk in,HYBRID MAIZE SEED (HIGHLAND) 2KG,2,Ksh1200,cash 
+288,17/10/26,,IVERMECTIN 1% INJECTABLE 50ML,5,"5,150/=",CASH
+289,17/10/26,walkin,Urea 50kg,4,,mpesa
+290,17/10/26,walk in,Organic Compost 25kg,2,"1,640",M-pesa
+291,17/10/26,walk in,CAN,1,"KES 4,480",Cash
+292,17/10/26,,DAP small,1 pcs,,cash 
+293,17/10/26,,Ivermectin 1% Injectable 50ml,5,515,cash
+294,19/10/26,,urea 50kg,2,"KES 9,600",mpesa
+295,19/10/26,,can fertilizer 10kg,3 units,3120,MPESA
+296,19/10/26,kamau muraya,Intramammary tubes,2,370,CREDIT
+297,19/10/26,,Hybri dMaize Seed (Highland) 2kg,5,3000,CASH
+298,19/10/26,,CANFertilizer50kg,3,13440,cash 
+299,19/10/26,,MineralLickBlock5kg,3 units,"2,337/=",mpesa
+300,19/10/26,walkin,Beans Seed (Rosecoco) 1kg,2,740,M-pesa
+301,19/10/26,walkin,Intramammary Tube (matitis),6,"1,110/=",M-pesa
+302,19/10/26,-,penicillin-streptomycin 100ml,3,"2,160/=",MPESA
+303,19/10/26,cash cust,DAPFertilizer50kg,2,"10,260/=",mpesa
+304,19/10/26,walk in,CAN Fertilizer 10kg,3,"KES 3,120",mpesa
+305,19/10/26,walkin,Calf Pellets 70kg,3,"KES 10,500",M pesa
+306,19/10/26,,INTRAMAMMARY TUBE (MASTITIS),6,"1,110/=",Mpesa
+307,19/10/26,,POULTRY ELECTROLYTES SACHET,5,Ksh525,M-pesa
+308,19/10/26,,PENICILLIN-STREPTOMYCIN 100ML,1,720,cash 
+309,19/10/26,-,Hybrid Maize Seed (Highlland) 2kg,1,600,cash 
+310,19/10/26,walkin,mastitis tube,2,370/=,CASH
+311,19/10/26,walk in,CAN Fertilizer 10kg,2,"2,080/=",cash
+312,19/10/26,cash cust,IntramammaryTube(mastitis),6,"KES 1,110",MPESA
+313,,,TOTAL,,"82,914",
+314,19/10/26,walkin,Cypermethrin Insecticide 250ml,1,KES 620,M-pesa
+315,19/10/26,cash cust,NPK 17:17:17 50kg,3,Ksh15720,MPESA
+316,19/10/26,,Piperazine Poultry DDewormer 100g,1,Ksh155,cash
+317,21/10/26,walkin,COPPER OXYCHLORIDE 1KG,1,Ksh770,cash
+318,21/10/26,walkin,COPPER OXYCHLORIDE 1KG,1,Ksh770,cash
+319,21/10/26,,Dairy meal,1,"KES 2,940",MPESA
+320,21/10/26,,CAN,1,4480,M pesa
+321,21/10/26,,Needles 18G (pack of 10),2,310/=,M pesa
+322,21/10/26,cash cust,urea 50kg,3,"14,400",cash
+323,21/10/26,-,Beans Seed (Rosecoco) 1kg,1,370,mpesa
+324,21/10/26,cash cust,Dair Meal 70kg,1,Ksh2940,M-pesa
+325,21/10/26,walk in,D.A.P 50kg,1,,M-pesa
+326,21/10/26,,dap 10 kg,2,2280,MPESA
+327,Oct 21,-,Tomato Hybrid Seed 10g,1 bags,1540,MPESA
+328,21/10/26,Wachira Gichuru,Jembe H(oe),2,1240,CREDIT
+329,21/10/26,wachira gichuru,Beans Seed (Rosecoco) 1kg,2,KES 740,credit
+330,21/10/26,,Cabbage Hybbrid Seed 10g,3,Ksh1620,Mpesa
+331,21/10/26,Kinyanjui Karimi,Mancozeb,2 pcs,"1,340/=",mpesa
+332,21/10/26,Karimi Kinyanjui,Cypermethriin Insecticide 250ml,2,Ksh1240,MPESA
+333,,,TOTAL,,"32,890",
+334,21/10/26,Maina Wainaina,Amitraz 12.5% Acaricide 1L,1,1700,Mpesa
+335,21/10/26,,CAN Fertilizer 10kg,2,2080,Mpesa
+336,21/10/26,,DAP small,1,Ksh1200,mpesa
+337,21/10/26,,Gumboro Vaccine 1000 doses,2,"KES 1,957",M-pesa
+338,21/10/26,K. Mwangi,layer mash,5,Ksh17150,M pesa
+339,21/10/26,Kariuki Mwangi,DAP 10kg,1,"1,200/=",Mpesa
+340,21/10/26,Mwangi Kariuki,Urea 50kg,1,"4,800",M-pesa
+341,21/10/26,Githinji Wainaina,OTC 20% LA,1,Ksh636,credit
+342,21/10/26,Githinji Wainaina,Wound Spray 200ml,5,"KES 2,050",Credit
+343,21/10/26,,newcastle vaccine 1000 doses,1,Ksh930,Cash
+344,Oct 22,,can fertilizer 10kg,2,"2,080",M-pesa
+345,22/10/26,cash cust,chick mash,1,Ksh3710,CASH
+346,22/10/26,,Kale(SukumaWiki)Seed100g,1,225/=,cash 
+347,22/10/26,,C.A.N,2,"KES 8,960",cash 
+348,22/10/26,-,Needles 18G (pack of 10),1,155,cash
+349,22/10/26,walk in,CAN Fertiizer 50kg,1,"4,480/=",CASH
+350,22/10/26,,DAP Fertilizeer 50kg,1 units,"5,130/=",Cash
+351,22/10/26,,DAP 10kg,1,1200,Mpesa
+352,22/10/26,,Wheat Bran 70kg,2 units,"3,820",MPESA
+353,22/10/26,walkin,CAN FERTILIZER 10KG,1,"1,040",MPESA
+354,22/10/26,,BrachiariaFodderSeed1kg,1,"1,700",CASH
+355,22/10/26,,hybrid maize 2kg,1,Ksh600,M-pesa
+356,22/10/26,,syring 10ml,1,Ksh30,MPESA
+357,22/10/26,,DAP Fertiilizer 10kg,1,"1,200",M-pesa
+358,22/10/26,,mast tube,4,740/=,Mpesa
+359,22/10/26,walkin,LayersMash70kg,2,7000,mpesa
+360,22/10/26,Wainaina Maina,cypermethrin insecticide 250ml,3,"1,860",credit
+361,22/10/26,M. Wainaina,GLYPHOSATE HERBICIDE 1L,1,KES 670,Credit
+362,22/10/26,walk in,Pour-On Acaricide 1L,1,,cash 
+363,22/10/26,cash cust,Cypermethrin Insecticie 250ml,1,Ksh620,CASH
+364,22/10/26,Mwangi Kariuki,LAYERS,1,"3,500/=",Mpesa
+365,22/10/26,Kariuki Mwangi,MINERAL LICK BLOCK 5KG,2,"1,640",Mpesa
+366,22/10/26,,SulphurDust1kg,2,Ksh870,CASH
+367,,,,,,
+368,Oct 22,,COPPER OXYCHLORIDE 1KG,10,770,CASH
+369,23/10/26,Ndungu Mugo,Wheat Bran 70kg,5,"9,550",Cash
+370,23/10/26,Gichuru Wachira,Inramammary Tube (mastitis),1,,M pesa
+371,23/10/26,Maina Wainaina,NPK 17:17:17 50KG,1,"5,240",Mpesa
+372,23/10/26,maina wainaina,Wheat Bran 70kg,2,"3,820/=",MPESA
+373,23/10/26,Maina Wainaina,diminazene injection 23.6% 10g,5,Ksh2700,mpesa
+374,Oct 23,Kariuki Wainaina,Ivermectin 1% Injectable 550ml,1,"1,030/=",credit
+375,23/10/26,,Wheat Bran70kg,2,"3,820",cash
+376,23/10/26,,organic compost 25kg,1,820,cash 
+377,,,TOTAL,,"50,266",
+378,23/10/26,walk in,Hybrid Maize Seed (Mid-altitude) 2kg,1,KES 580,cash
+379,23/10/26,walkin,Chicks mash 70,2,7420,cash
+380,Oct 23,walkin,Gumboots,1,1130,mpesa
+381,Oct 23,,C.A.N,1 units,"4,480",M pesa
+382,23/10/26,walk in,Syrnge 10ml,2,60,mpesa
+383,23/10/26,walkin,Chicck Mash 70kg,2,Ksh7420,MPESA
+384,23/10/26,,mineral lick block 5kg,5,"4,100/=",cash
+385,23/10/26,,cabbage hybrid seed 10g,2 units,"KES 1,080",cash
+386,23/10/26,,DAP 10kg,2,"2,400/=",MPESA
+387,23/10/26,-,Layers  Mash 70kg,1,"3,500/=",M pesa
+388,23/10/26,walkin,poultry electrolytes sachet,1,105,M-pesa
+389,23/10/26,walkin,Mineral Lick Block 5kg,1,820,MPESA
+390,23/10/26,walk in,DAP 10kg,1,1200,Cash
+391,23/10/26,walk in,DAP 10kg,1,1200,Cash
+392,24/10/26,Kamau Muraya,Sryinge 10ml,1,30,credit
+393,24/10/26,kamau muraya,Cyppermethrin Dip 1L,2,"2,980/=",credit
+394,24/10/26,kamau muraya,dairy mael,2,"5,880",deni
+395,24/10/26,,NPK 23:23:0 50kg,2,"10,380/=",M-pesa
+396,24/10/26,walk in,DAP 10kg,1,1200,MPESA
+397,24/10/26,Maina Wainaina,CAN Fertilizer 10kg,3,"KES 3,120",mpesa
+398,Oct 24,Wainaina Maina,Dairy meal,1,"2,940/=",MPESA
+399,24/10/26,walkin,CAN FERTILIZER 10KG,1,"1,040",Cash
+400,24/10/26,-,IM tube,1 bags,KES 185,CASH
+401,24/10/26,,Organic Compost 25kg,2,"1,640",cash
+402,24/10/26,,DAIRY MEAL 70KG,1,"2,940",MPESA
+403,24/10/26,,CAN FERTILIZER 10KG,2 bags,"2,080",Mpesa
+404,24/10/26,,DAP 50,1,Ksh5130,cash
+405,24/10/26,,CAN Fertilizer 10kg,1,1040,Cash
+406,24/10/26,walkin,Glyphosate,10,6700,cash
+407,24/10/26,-,Onion Seed 100g,5 pc,"9,800",cash 
+408,24/10/26,,DAIRY MEAL 70KG,1,"2,940",mpesa
+409,24/10/26,,can fertilizer 10kg,1,"1,040/=",M-pesa
+410,24/10/26,Kariuki Mwangi,Mancozeb,1,KES 670,Mpesa
+411,24/10/26,Kariuki Mwangi,LayersMash70kg,1 pc,"3,500/=",
+412,24/10/26,Gichuru Wachira,CHICK MASH,1 pcs,"3,710/=",deni
+413,24/10/26,walk in,oxytetracycline LA,3 bags,2010,cash 
+414,24/10/26,Karimi Kimani,CYPERMETHRIN DIP 1L,1,"1,490",Deni
+415,24/10/26,cash cust,KALE (SUKUMA WIKI) SEED 100G,2,Ksh450,M-pesa
+416,24/10/26,-,Cypermethrin Insecticide 250ml,,"KES 3,100",CASH
+417,24/10/26,,Cypermethrin Dip 1L,1,1490,cash
+418,24/10/26,kiptoo karanja,Gumboro Vaccine 1000 doses,2,"2,060/=",mpesa
+419,26.10.2026,cash cust,Manoczeb Fungicide 1kg,1,Ksh670,M-pesa
+420,26.10.2026,,Organic Comppost 25kg,1 units,Ksh820,Mpesa
+421,26.10.2026,cash cust,Cypermethrin Insecticide 250ml,3,"KES 1,860",M-pesa
+422,26.10.2026,,Glyphhosate Herbicide 1L,5,"KES 3,350",cash
+423,26.10.2026,M. Ng'ang'a,cabbage hybrid seed 10g,2,Ksh1080,CREDIT
+424,26.10.2026,Maina Ng'ang'a,Cypermethrin Insecticide 250ml,5,"KES 3,100",Credit
+425,26.10.2026,Maina Ng'ang'a,NPK 23:23:0 50kg,1 units,"5,190/=",Credit
+426,26.10.2026,N. Nderitu,Organic Compost 25kg,2,"1,640",Mpesa
+427,Oct 26,Ngugi Nderitu,DAP small,3,Ksh3600,M-pesa
+428,26.10.2026,,mancozeb 1 kg,2 units,Ksh1340,M pesa
+429,26.10.2026,,Pruning Shears,2 pcs,"1,860",MPESA
+430,26.10.2026,,Amprolium Cocccidiostat 100g,5,"1,800/=",
+431,26.10.2026,,MaizeGerm70kg,2,4220,mpesa
+432,26.10.2026,Waithera Chege,glyphosate 1ltr,2 bags,"1,340",mpesa
+433,26.10.2026,Waithera Chege,Knapsack Sprayer 16L,1,"4,330",M pesa
+434,26.10.2026,walk in,Dexamethasone Injetcion 30ml,2,Ksh990,CASH
+435,26.10.2026,walk in,"2,4-D HERBICIDE 1L",2 pc,1440,M pesa
+436,26.10.2026,,Hybrid Maize Seed (Mid-altitude) 2kg,1,KES 580,M-pesa
+437,26.10.2026,walkin,Hybrid Maize Seed (Mid-altitude) 2kg,2,1160,cash 
+438,26.10.2026,,D/meal,1,"2,940/=",Mpesa
+439,,,,,,
+440,26.10.2026,walk in,H/maize seed 2kg,1,600,MPESA
+441,27.10.2026,,BEANS SEED (ROSECOCO) 1KG,3,Ksh1110,MPESA
+442,27.10.2026,walkin,gumboro vaccine 1000 doses,5,"5,150/=",M pesa
+443,27.10.2026,,can fertilizer 10kg,1,"KES 1,040",Mpesa
+444,27.10.2026,Macharia Maina,PiperazinePoultryDewormer100g,1,155,Cash
+445,27.10.2026,Macharia Maina,syring 10ml,1,30,cash 
+446,27.10.2026,Kariuki Wainaina,Broiler Staretr 50kg,1,3240,Credit
+447,27.10.2026,Kariuki Wainaina,urea 50kg,5,"24,000",credit
+448,27.10.2026,K. Wainaina,HybridMaizeSeed(Mid-altitude)2kg,2,1160,
+449,27.10.2026,Maina Wainaina,BEANS SEED (ROSECOCO) 1KG,1 pc,KES 370,Deni
+450,27.10.2026,Maina Wainaina,metalaxyl + mancozeb 1kg,1,Ksh1800,deni
+451,28.10.2026,G. Mbugua,Diminazene Injection 23.6% 10g,1,KES 540,Credit
+452,28.10.2026,Macharia Maina,Maize Germ 70kg,2,4220,cash 
+453,28.10.2026,cash cust,Hybrid Maize Seed (HHighland) 2kg,10,"6,000/=",CASH
+454,28.10.2026,,DAP 10kg,2,"2,400",M-pesa
+455,28.10.2026,,Syringes 10 ml,1,,Mpesa
+456,28.10.2026,,Beans Seed (Rosecoco) 1kg,1,370/=,cash
+457,28.10.2026,cash cust,Sringe 10ml,2,60/=,cash
