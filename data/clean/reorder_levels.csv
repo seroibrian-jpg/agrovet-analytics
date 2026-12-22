@@ -1,0 +1,11 @@
+product,avg_daily,peak_daily,peak_month,current_reorder_level,recommended_reorder_level,suggested_order_qty
+Dairy Meal 70kg,2.75,4.04,2025-12,25,41,57
+Layers Mash 70kg,1.45,2.12,2026-02,15,24,30
+DAP Fertilizer 50kg,0.92,2.17,2026-04,20,24,31
+Chick Mash 70kg,0.95,1.33,2026-07,10,17,19
+CAN Fertilizer 50kg,0.66,1.67,2026-04,15,19,24
+Calf Pellets 70kg,0.61,1.54,2026-01,8,17,22
+NPK 17:17:17 50kg,0.41,1.17,2026-10,10,14,17
+Growers Mash 70kg,0.59,0.88,2025-11,6,12,13
+Maize Germ 70kg,0.91,1.4,2025-11,8,17,20
+NPK 23:23:0 50kg,0.35,0.96,2026-10,10,14,14

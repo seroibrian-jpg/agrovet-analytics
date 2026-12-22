@@ -1,0 +1,68 @@
+product_id,product_name,category,unit,supplier_id,current_buying_price,current_selling_price,reorder_level
+P001,Dairy Meal 70kg,Animal Feeds,bag,S01,2730,2940,25
+P002,Calf Pellets 70kg,Animal Feeds,bag,S01,3190,3500,8
+P003,Layers Mash 70kg,Animal Feeds,bag,S01,3240,3500,15
+P004,Chick Mash 70kg,Animal Feeds,bag,S01,3400,3710,10
+P005,Growers Mash 70kg,Animal Feeds,bag,S01,3140,3400,6
+P006,Broiler Starter 50kg,Animal Feeds,bag,S01,2990,3240,5
+P007,Pig Finisher Meal 70kg,Animal Feeds,bag,S01,2780,3040,4
+P008,Maize Germ 70kg,Animal Feeds,bag,S01,1910,2110,8
+P009,Wheat Bran 70kg,Animal Feeds,bag,S01,1700,1910,8
+P010,Mineral Lick Block 5kg,Animal Feeds,each,S01,670,820,10
+P011,Oxytetracycline 20% LA 100ml,Veterinary Drugs,bottle,S02,495,670,12
+P012,Penicillin-Streptomycin 100ml,Veterinary Drugs,bottle,S02,540,720,8
+P013,Ivermectin 1% Injectable 50ml,Veterinary Drugs,bottle,S02,800,1030,8
+P014,Albendazole 2.5% Drench 1L,Veterinary Drugs,bottle,S02,980,1290,6
+P015,Levamisole Drench 1L,Veterinary Drugs,bottle,S02,880,1130,5
+P016,Multivitamin Injectable 100ml,Veterinary Drugs,bottle,S02,445,620,10
+P017,Intramammary Tube (mastitis),Veterinary Drugs,tube,S02,125,185,24
+P018,Teat Dip 5L,Veterinary Drugs,jerrycan,S02,1540,2060,3
+P019,Wound Spray 200ml,Veterinary Drugs,can,S02,290,410,8
+P020,Diminazene Injection 23.6% 10g,Veterinary Drugs,sachet,S02,360,540,6
+P021,Dexamethasone Injection 30ml,Veterinary Drugs,bottle,S02,340,495,6
+P022,Syringe 10ml,Veterinary Drugs,each,S02,15,30,50
+P023,Needles 18G (pack of 10),Veterinary Drugs,pack,S02,95,155,10
+P024,Poultry Electrolytes Sachet,Veterinary Drugs,sachet,S02,60,105,30
+P025,Piperazine Poultry Dewormer 100g,Veterinary Drugs,sachet,S02,95,155,12
+P026,Amprolium Coccidiostat 100g,Veterinary Drugs,sachet,S02,235,360,8
+P027,Tylosin Water Soluble 100g,Veterinary Drugs,sachet,S02,540,770,5
+P028,Newcastle Vaccine 1000 doses,Veterinary Drugs,vial,S02,670,930,8
+P029,Gumboro Vaccine 1000 doses,Veterinary Drugs,vial,S02,770,1030,6
+P030,Fowl Pox Vaccine 500 doses,Veterinary Drugs,vial,S02,720,980,3
+P031,Cypermethrin Dip 1L,Acaricides,bottle,S02,1130,1490,6
+P032,Amitraz 12.5% Acaricide 1L,Acaricides,bottle,S02,1290,1700,6
+P033,Pour-On Acaricide 1L,Acaricides,bottle,S02,1440,1910,4
+P034,Mancozeb Fungicide 1kg,Agrochemicals,pack,S03,495,670,10
+P035,Copper Oxychloride 1kg,Agrochemicals,pack,S03,580,770,8
+P036,Metalaxyl + Mancozeb 1kg,Agrochemicals,pack,S03,1390,1800,5
+P037,Cypermethrin Insecticide 250ml,Agrochemicals,bottle,S03,435,620,10
+P038,Lambda-cyhalothrin 250ml,Agrochemicals,bottle,S03,540,740,6
+P039,Glyphosate Herbicide 1L,Agrochemicals,bottle,S03,465,670,10
+P040,"2,4-D Herbicide 1L",Agrochemicals,bottle,S03,540,720,6
+P041,Sulphur Dust 1kg,Agrochemicals,pack,S03,290,435,6
+P042,Foliar Feed 1L,Agrochemicals,bottle,S03,670,930,5
+P043,Hybrid Maize Seed (Highland) 2kg,Seeds,pack,S04,475,600,20
+P044,Hybrid Maize Seed (Mid-altitude) 2kg,Seeds,pack,S04,455,580,15
+P045,Beans Seed (Rosecoco) 1kg,Seeds,pack,S04,270,370,15
+P046,Kale (Sukuma Wiki) Seed 100g,Seeds,pack,S04,145,225,10
+P047,Cabbage Hybrid Seed 10g,Seeds,pack,S04,390,540,8
+P048,Tomato Hybrid Seed 10g,Seeds,pack,S04,1130,1540,5
+P049,Onion Seed 100g,Seeds,pack,S04,1540,1960,4
+P050,Spinach Seed 100g,Seeds,pack,S04,195,310,8
+P051,Brachiaria Fodder Seed 1kg,Seeds,pack,S04,1290,1700,3
+P052,DAP Fertilizer 50kg,Fertilizers,bag,S03,4690,5130,20
+P053,CAN Fertilizer 50kg,Fertilizers,bag,S03,4040,4480,15
+P054,NPK 17:17:17 50kg,Fertilizers,bag,S03,4800,5240,10
+P055,NPK 23:23:0 50kg,Fertilizers,bag,S03,4750,5190,10
+P056,Urea 50kg,Fertilizers,bag,S03,4370,4800,8
+P057,DAP Fertilizer 10kg,Fertilizers,bag,S03,1040,1200,15
+P058,CAN Fertilizer 10kg,Fertilizers,bag,S03,870,1040,15
+P059,Organic Compost 25kg,Fertilizers,bag,S03,550,820,10
+P060,Knapsack Sprayer 16L,Equipment & Tools,each,S05,3300,4330,2
+P061,Milking Can 20L,Equipment & Tools,each,S05,1960,2680,2
+P062,Gumboots,Equipment & Tools,pair,S05,770,1130,4
+P063,Jembe (Hoe),Equipment & Tools,each,S05,435,620,6
+P064,Pruning Shears,Equipment & Tools,each,S05,620,930,3
+P065,Poultry Feeder (plastic),Equipment & Tools,each,S05,260,410,6
+P066,Poultry Drinker 5L,Equipment & Tools,each,S05,225,360,6
+P067,Infrared Brooder Bulb 250W,Equipment & Tools,each,S05,720,1030,2
